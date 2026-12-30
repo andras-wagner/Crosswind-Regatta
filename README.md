@@ -2,13 +2,15 @@
 
 A 3D sailing race that runs in the browser. Race three rival boats around six marks, trim your sail, and tack your way upwind.
 
+**[Play now](https://andras-wagner.github.io/Crosswind-Regatta/)**, no download or account needed.
+
 ![Racing at golden hour](images/race.jpg)
 
 ![Sailing the lagoon](images/lagoon.jpg)
 
 ## Play
 
-Open `index.html` in a browser that supports WebGL2. There is nothing to install or build. You need an internet connection, because p5.js and the fonts load from the web.
+[Play online](https://andras-wagner.github.io/Crosswind-Regatta/), or open `index.html` on your computer. Either way you need a browser that supports WebGL2, and there is nothing to install or build. You need an internet connection, because p5.js and the fonts load from the web.
 
 If it runs slowly, press G to choose a lower detail level.
 
