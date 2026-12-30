@@ -28,12 +28,27 @@ If it runs slowly, press G to choose a lower detail level.
 
 Touchscreens get on-screen steering and sail buttons.
 
+## Documentation
+
+- [How to play](docs/how-to-play.md): sailing basics, the course and the race display
+- [How it works](docs/how-it-works.md): physics, rivals, waves and the renderer
+- [Customising](docs/customising.md): change the course, wind, boats and lighting, or put the game online
+
+## Trailer
+
+Watch it in [16:9](trailer/crosswind-trailer-16x9.mp4) or [9:16](trailer/crosswind-trailer-9x16.mp4).
+
 ## Files
 
 - `index.html`: the whole game, including its shaders, sound and music
+- `docs/`: the documentation
 - `trailer/`: the 30-second trailer in 16:9 and 9:16
 - `images/`: screenshots
 
 ## Built with
 
 [p5.js](https://p5js.org) 1.9.4 runs the canvas, game loop and input. The renderer is custom WebGL2, and the sound and music are generated with the Web Audio API. The fonts are Barlow and Barlow Condensed.
+
+## Licence
+
+No open-source licence has been granted for this game, so all rights are reserved. p5.js and the fonts are covered by their own licences.
